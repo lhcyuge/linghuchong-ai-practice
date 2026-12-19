@@ -1,0 +1,4 @@
+# Prevent line-ending conversion from breaking fixed SHA-256 self-checks
+# (e.g. student-pack vendor/p01.py) when checking out on Windows.
+*.py -text
+*.bat text eol=crlf

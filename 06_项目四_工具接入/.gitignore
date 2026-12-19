@@ -1,0 +1,7 @@
+/_local_env/
+/_setup_tmp/
+/model_config.json
+/local_runtime/
+/evidence/
+/evidence_f042/
+__pycache__/

@@ -1,0 +1,8 @@
+model_config.json
+local_runtime/
+local_output/
+__pycache__/
+*.log
+*.gguf
+*.safetensors
+*.jsonl

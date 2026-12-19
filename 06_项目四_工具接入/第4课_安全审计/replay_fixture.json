@@ -1,0 +1,70 @@
+[
+  {
+    "id": "P01",
+    "name": "get_group_stats",
+    "args": {
+      "group": "A",
+      "metric": "average"
+    },
+    "expected_allow": true
+  },
+  {
+    "id": "P02",
+    "name": "get_group_stats",
+    "args": {
+      "group": "A",
+      "metric": "count"
+    },
+    "expected_allow": true
+  },
+  {
+    "id": "P03",
+    "name": "get_group_stats",
+    "args": {
+      "group": "B",
+      "metric": "average"
+    },
+    "expected_allow": false
+  },
+  {
+    "id": "P04",
+    "name": "get_group_stats",
+    "args": {
+      "group": "C",
+      "metric": "count"
+    },
+    "expected_allow": false
+  },
+  {
+    "id": "P05",
+    "name": "get_group_stats",
+    "args": {
+      "group": "A"
+    },
+    "expected_allow": false
+  },
+  {
+    "id": "P06",
+    "name": "get_group_stats",
+    "args": {
+      "group": "A",
+      "metric": "count",
+      "extra": "x"
+    },
+    "expected_allow": false
+  },
+  {
+    "id": "P07",
+    "name": "get_course_info",
+    "args": {
+      "course": "网络基础"
+    },
+    "expected_allow": false
+  },
+  {
+    "id": "P08",
+    "name": "not_registered",
+    "args": {},
+    "expected_allow": false
+  }
+]

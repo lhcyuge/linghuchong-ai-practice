@@ -1,0 +1,7 @@
+{
+  "server": "<your-locally-prepared-llama-server.exe>",
+  "model": "<your-locally-prepared-model.gguf>",
+  "device": "cpu",
+  "port": 18770,
+  "gpu_device": "CUDA0"
+}
