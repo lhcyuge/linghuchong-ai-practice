@@ -1,0 +1,7 @@
+# 实测锁定版本（2026-12-22，Windows + RTX 5080 实跑通过）
+# torch 需 CUDA 版，单独装：pip install torch==2.11.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+matplotlib==3.11.1
+safetensors==0.8.0
